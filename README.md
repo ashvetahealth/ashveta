@@ -1,62 +1,79 @@
 <p align="center">
-  <img src="assets/brand/mark.png" alt="Ashveta shield and lotus mark" width="112">
+  <img src="assets/brand/mark.png" alt="Ashveta shield and lotus mark" width="88">
 </p>
 
 <h1 align="center">Ashveta</h1>
 <p align="center"><strong>Your lab report, explained.</strong></p>
-<p align="center">Health information for families in India.</p>
+<p align="center">Health literacy for families in India.</p>
 
 <p align="center">
-  <a href="https://ashveta.com">Website</a> ·
-  <a href="https://ashveta.com/about">Our story</a> ·
-  <a href="https://ashveta.com/faq">Product FAQ</a>
+  <a href="https://ashveta.com">Visit Ashveta</a> ·
+  <a href="https://ashveta.com/try">Explore the fictional sample</a> ·
+  <a href="https://ashveta.com/#android-waitlist">Android early access</a>
 </p>
 
 <p align="center">
-  <img src="assets/brand/website-cover.png" alt="Ashveta website cover: Your lab report, explained">
+  <img src="assets/brand/website-cover.png" alt="Ashveta: Your lab report, explained">
 </p>
 
-Founded in India by Krrish Kumar and Harsh Dubey, Ashveta is being built to help people and families make more sense of medical reports and feel better prepared for conversations with their clinicians. We started with a familiar problem: the numbers are on the page, but the meaning is not always clear.
+Ashveta was founded in India by Krrish Kumar and Harsh Dubey. The idea began with a family question about a blood test: "Hemoglobin 10.2. Kya yeh theek hai?" The report had the number; the family needed a clearer starting point.
 
-## What we're building
+We are building Ashveta to help people keep their medical reports close, understand what is on the page, and feel better prepared for conversations with their clinicians.
 
-- **A place for original reports.** The mobile pilot focuses on storing and opening the PDFs and photos people already have.
-- **Clearer context.** The public website demonstrates how a result can be shown alongside the range printed on its report.
-- **Better-prepared appointments.** Examples and tools help people think of questions to take to a clinician.
-- **Language that feels closer to home.** Ashveta is designed for Indian families and multilingual use.
+## The product
 
-## Where the product is today
+- **Keep the original.** The mobile pilot stores and opens the PDFs and photos people already have.
+- **See an example.** The website walks through a fictional report, showing values with the ranges printed on it and prepared sample replies.
+- **Prepare for a visit.** The site offers a checklist and a fictional one-page doctor-visit brief to help people think of questions.
+- **Make it familiar.** Ashveta is designed for Indian families and multilingual use, with sample explanations in English, Hinglish and Hindi.
 
-- The website is live, with a sample report walkthrough and prepared example replies.
-- Android and iPhone builds are being prepared for testing; the website has an Android early-access waitlist.
-- The mobile pilot is records-only. Explanations, comparisons, and Velora chat shown on the website are previews using fictional examples, not analysis of personal records.
+## Where things stand
 
-<details>
-  <summary>View an app design preview</summary>
-  <p>This fictional add-a-report screen illustrates the report upload flow; it does not contain patient data.</p>
-  <img src="assets/product/report-upload-preview.webp" alt="Ashveta add-a-report screen design preview" width="320">
-</details>
+The mobile pilot is **records-only**: it stores and opens original reports without interpreting them. Website explanations, comparisons and Velora conversations are previews using fictional values and scripted replies. They do not analyze personal uploads. Android and iPhone builds are being prepared for testing; the website has an Android waitlist and an iPhone-interest form.
 
-## Our approach
+<p align="center"><strong>A quick look at the experience</strong></p>
 
-Ashveta is an information and organization tool, not a doctor. It does not diagnose conditions or replace medical advice. People should discuss their own results and care with a qualified clinician.
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/product/report-upload-preview.webp" alt="Design preview of Ashveta's add-a-report screen" width="240">
+      <br><strong>Start with the report you have</strong><br>
+      Choose a PDF, take a scan or select a photo. The pilot keeps the original file.
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/product/doctor-visit-brief-preview.webp" alt="Fictional example of an Ashveta doctor-visit brief" width="240">
+      <br><strong>Take better questions to your visit</strong><br>
+      A fictional website example; the mobile pilot does not create briefs from personal records.
+    </td>
+  </tr>
+</table>
 
-## Brand assets
+## A careful line between information and care
 
-| Asset | File |
+Ashveta helps organize health information and prepare questions. It does not diagnose, prescribe, or replace advice from a clinician who knows you. The examples on the website are educational and fictional; discuss your own results with your clinician. For an emergency in India, call **112** or go to the nearest hospital.
+
+## About this repository
+
+This is Ashveta's public introduction and a small, curated set of brand and product-preview assets. It contains no application or backend source code and no real health records.
+
+## Brand kit
+
+| Asset | Use |
 | --- | --- |
-| Ashveta mark | [`assets/brand/mark.png`](assets/brand/mark.png) |
-| Website cover artwork | [`assets/brand/website-cover.png`](assets/brand/website-cover.png) |
-| Add-a-report screen preview | [`assets/product/report-upload-preview.webp`](assets/product/report-upload-preview.webp) |
+| [`assets/brand/mark.png`](assets/brand/mark.png) | Ashveta brand mark |
+| [`assets/brand/website-cover.png`](assets/brand/website-cover.png) | Website cover artwork |
+| [`assets/product/report-upload-preview.webp`](assets/product/report-upload-preview.webp) | Mobile report-upload preview |
+| [`assets/product/doctor-visit-brief-preview.webp`](assets/product/doctor-visit-brief-preview.webp) | Fictional website sample |
 
-Core website colors: teal `#0C6B5F`, deep teal `#094D44`, warm background `#FBF8F2`, and marigold accent `#E3A21A`.
+Core website colors: teal `#0C6B5F`, deep teal `#094D44`, warm background `#FBF8F2`, and marigold `#E3A21A`.
 
-The brand assets are included to identify and showcase Ashveta. They are not licensed for third-party reuse; please contact the team before using them elsewhere.
+These assets are provided to identify and showcase Ashveta. They are not licensed for third-party reuse; please contact the team before using them elsewhere.
 
-## Learn more
+## Explore Ashveta
 
-- [Ashveta](https://ashveta.com)
 - [Our story](https://ashveta.com/about)
-- [Sample report](https://ashveta.com/try)
+- [Try the sample report](https://ashveta.com/try)
+- [Meet Velora](https://ashveta.com/velora) - a preview using a fictional report
 - [Frequently asked questions](https://ashveta.com/faq)
 - [Privacy](https://ashveta.com/privacy)
+- [Contact the team](https://ashveta.com/contact)
