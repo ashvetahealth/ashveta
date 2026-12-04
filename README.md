@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/brand/website-cover.png" alt="Ashveta: Your lab report, explained">
+  <img src="assets/product/family-reading-report.webp" alt="A mother and daughter reviewing a medical report together">
 </p>
 
 Ashveta was founded in India by Krrish Kumar and Harsh Dubey. The idea began with a family question about a blood test: "Hemoglobin 10.2. Kya yeh theek hai?" The report had the number; the family needed a clearer starting point.
@@ -61,7 +61,7 @@ This is Ashveta's public introduction and a small, curated set of brand and prod
 | Asset | Use |
 | --- | --- |
 | [`assets/brand/mark.png`](assets/brand/mark.png) | Ashveta brand mark |
-| [`assets/brand/website-cover.png`](assets/brand/website-cover.png) | Website cover artwork |
+| [`assets/product/family-reading-report.webp`](assets/product/family-reading-report.webp) | Family-focused product artwork |
 | [`assets/product/report-upload-preview.webp`](assets/product/report-upload-preview.webp) | Mobile report-upload preview |
 | [`assets/product/doctor-visit-brief-preview.webp`](assets/product/doctor-visit-brief-preview.webp) | Fictional website sample |
 
